@@ -1,0 +1,176 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Poppins, sans-serif;
+    
+
+}
+
+main {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f0f0f0;
+}
+
+.inner-container {
+    width: 25rem;
+    
+    border: 2px solid black;
+    border-radius: 7px;
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+    padding: 1rem 0 1.5rem 0;
+    background-color: #ffffff;
+    
+}
+
+.inner-container h2 {
+
+    font-size: 2.5rem;
+    margin: 1rem;
+}
+
+.field {
+    height: 3rem;
+    width: 18.75rem;
+    
+    padding: 12px;
+    margin: 0.5rem;
+    
+    border-radius: 3px;
+
+    font-size: 1rem;
+}
+
+.remember-forget {
+    width: 18.75rem;
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.remember-me-label{
+    display: flex;
+    cursor: pointer;
+
+    /* border: 2px solid black; */
+}
+
+.remember-me-label span {
+    margin-left: 2px;
+}
+
+.agreement p {
+    width: 18.75rem;
+
+    margin-top: 1rem;
+
+    font-size: .74rem;
+    text-align: center;
+}
+
+
+.login-box button{
+    height: 3rem;
+    width: 18.75rem;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 12px;
+    margin: .5rem 1rem;
+
+    background-color: #66ff00;
+    
+    border-radius: 40px;
+    font-weight: 550;
+    font-size: 1rem;
+    transition: .2s ease;
+}
+
+.login-box button:hover{
+    background-color: #55cc00;
+    cursor: pointer;
+}
+
+.or-line {
+    width: 18.75rem;
+    display: flex;
+    align-items: center;
+    text-align: center;
+}
+
+.or-line hr {
+    flex: 1;
+}
+
+.or-line span {
+    padding: 0 10px;
+}
+
+/* .or-div {
+    position: relative;
+    display: flex;
+    justify-content: center;
+}
+
+.or-div p{
+    position: absolute;
+    top: -0.73rem;
+    padding: 0 10px;
+    background-color: #ffffff;
+}
+.or-div .or-line{
+    width: 18.75rem;
+    border: 1px solid #cacaca;
+} */
+
+.sign-up-google button {
+    height: 3rem;
+    width: 18.75rem;
+
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    
+
+    padding: 12px;
+    margin: .5rem 1rem;
+
+    background-color: #fff;
+    
+    border-radius: 40px;
+    font-weight: 550;
+    font-size: 1rem;
+    transition: .2s ease;
+}
+
+.sign-up-google button:hover{
+    background-color: #e0e0e0;
+    cursor: pointer;
+}
+
+.sign-up-google button img {
+    height: 1.5rem;
+    width: 1.5rem;
+}
+
+.login{
+    margin-bottom: 1rem;
+}
+
+.login a {
+    text-decoration: none;
+}
+
+.login a:hover{
+    text-decoration: underline;
+}

@@ -1,0 +1,148 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Poppins, sans-serif;
+    /* border: 2px solid #cacaca; */
+}
+
+main {
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #084B83;
+}
+
+.container {
+
+    height: 30rem;
+    width: 24rem;
+    padding: 2rem; 
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    background-color: #80A1D4;
+    transition: ease;
+}
+
+
+.container h2 {
+    text-align: center;
+    font-size: 2rem;
+}
+
+.email-input-box,
+.pass-input-box {
+    position: relative;
+
+}
+
+.email-input-box input,
+.pass-input-box input{
+    width: 100%;
+    height: 3rem;
+    padding: 1rem;
+    font-size: 1rem;
+    border: none;
+
+    border-radius: 10px;
+
+}
+
+.email-input-box label,
+.pass-input-box label{
+    position: absolute;
+    left: .5rem;
+
+}
+
+.remember-box{
+    display: flex;
+    cursor: pointer;
+}
+
+.remember-box input {
+    cursor: pointer;
+}
+
+.remember-forgot {
+    display: flex;
+    justify-content: space-between;
+    font-size: 1rem;
+
+}
+
+
+.login-button button {
+    width: 100%;
+    height: 3rem;
+    font-size: 1rem;
+    font-weight: 550;
+    border: none;
+    border-radius: 10px;
+
+}
+
+.login-button button:hover {
+    cursor: pointer;
+    /* color: white; */
+}
+
+
+.login-button button:active {
+    background-color: #cacaca;
+    cursor: pointer;
+    /* color: white; */
+}
+
+.signup-link {
+    display: flex;
+    justify-content: center;
+    
+    /* align-items: center; */
+}
+
+.remember-forgot a,
+.signup-link a{
+    text-decoration: none;
+
+}
+
+.remember-forgot a:hover,
+.signup-link a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 600px){
+
+    .container {
+        height: 27rem;
+        width: 23rem;
+        
+    }
+    
+    .email-input-box input,
+    .pass-input-box input{
+    height: 2.8rem;
+    padding: .7rem;
+    font-size: .9rem;
+    border-radius: 6px;
+    }
+
+    .remember-forgot {
+        font-size: 0.9rem;
+    }
+
+    .login-button button {
+        height: 2.8rem;
+
+        border-radius: 6px;  
+    }
+
+    .signup-link {
+        font-size: 0.9rem;
+    }
+}

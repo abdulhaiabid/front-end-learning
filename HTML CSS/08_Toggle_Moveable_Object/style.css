@@ -1,0 +1,54 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    gap: 50px;
+}
+
+.outer-container {
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.moveable-object {
+    height: 100px;
+    width: 100px;
+    position: relative;
+    border-radius: 50%;
+    background-color: dodgerblue;
+
+}
+
+.btn-container {
+    width: 300px;
+
+    display: flex;
+    justify-content: space-between;
+}
+
+.controller-btn {
+    width: 140px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 210px;
+    background-color: #888888;
+    color: #fff;
+    font-size: large;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}

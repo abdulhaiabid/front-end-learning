@@ -1,0 +1,2 @@
+Objective: 
+I had done simple moving aninmation for the object i.e. circle. Next my objective is to add user input based animations. For example user would be able to set the animation duration, moving distance even axis.

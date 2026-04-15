@@ -1,0 +1,160 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    height: 100vh;
+    width: 100%;
+}
+
+.main-section {
+    height: 100vh;
+    width: 100%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: cornflowerblue;
+}
+
+.container {
+    padding: 40px;
+    background-color: white;
+}
+
+.container h1 {
+    margin: 10px 0;
+}
+
+.input-elements-container {
+    position: relative;
+}
+
+#task-input-field {
+    width: 400px;
+    margin: 10px 0;
+    padding: 10px;
+    padding-right: 72px;
+}
+
+#task-input-field::placeholder {
+    user-select: none;
+}
+
+#add-task-btn {
+    /* height: 100%; */
+    padding: 10px;
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    user-select: none;
+}
+
+.tasks-conatiner {
+    height: 400px;
+    word-wrap: break-word;
+    /* background-color: blue; */
+    overflow: auto;
+}
+
+.tasks-conatiner li { /* Moved to task-text*/
+    margin: 16px 0;
+    padding-left: 30px;
+    list-style-type: none;
+    position: relative;/*
+    user-select: none; */
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    /* background-color: cornflowerblue; */
+}
+
+.task-text {
+    max-width: 300px;
+    /* padding-left: 30px; */
+    list-style-type: none;
+    /* position: relative; */
+    /* background-color: cornflowerblue; */
+    user-select: none;
+    cursor: pointer;
+}
+
+.tasks-conatiner li:before { /* Moved to task-text::before*/
+    /* content: '';
+    height: 20px;
+    width: 20px;
+
+    position: absolute;
+    top: 50%;
+    left: 0;
+    transform: translate(0, -50%);
+
+    background-image: url('./elements/unchecked.png');
+    background-size: cover;
+    background-position: center;
+
+    cursor: pointer; */
+}
+
+.task-text::before {
+    content: '';
+    height: 20px;
+    width: 20px;
+
+    position: absolute;
+    top: 50%;
+    left: 0;
+    transform: translate(0, -50%);
+
+    background-image: url('./elements/unchecked.png');
+    background-size: cover;
+    background-position: center;
+
+    cursor: pointer;
+    user-select: none;
+}
+
+.cross-icon {
+    font-size: 22px;
+
+    height: 20px;
+    width: 20px;
+
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    /* position: absolute;
+    top: 50%;
+    right: 0;
+    transform: translateY(-50%); */
+
+    transition: background-color 200ms ease;
+    cursor: pointer;
+    user-select: none;
+}
+
+.cross-icon:hover {
+    background-color: #dedede;
+    /* background-color: rgb(121, 121, 189); */
+}
+
+.checked {
+    text-decoration: line-through;
+    /* position: relative; */
+}
+
+.checked::before {
+    background-image: url('./elements/checked.png');
+    /* background-size: cover;
+    background-position: center; */
+}
